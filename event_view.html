@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="euc-kr" />
+		<title>문자세상</title>
+		<link rel="stylesheet" href="css/reset.css" type="text/css"> 
+		<link rel="stylesheet" href="css/aos.css" type="text/css">
+		<script src="css/aos.js"></script>
+
+		<style type="text/css">
+			.clear::after{ content:""; clear:both; display:block;}
+			.event-wrap_sh{ width:1000px; height:1430px; margin:0 auto; padding:166px 0 0 0 ; background:url(20231013/event_bg.png); overflow:hidden;}
+			.event-wrap_sh a{ display:block;}
+
+			.event-tit{ width:1000px;}
+			.event-tit img{ position:relative;}
+			.event-tit img:nth-child(1){ float:right; animation:event-tit1 3s linear infinite normal;}
+			.event-tit img:nth-child(2){ float:left; animation:event-tit2 3s linear infinite normal;}
+@keyframes event-tit1{
+	0%{ left:0px;}
+	2%{ left:0px;}
+	10%{ left:-20px;}
+	18%{ left:0px;}
+	22%{ left:0px;}
+	30%{ left:-20px;}
+	42%{ left:0px;}
+	100%{ left:0px;}
+}
+@keyframes event-tit2{
+	0%{ transform: rotate(0deg);}
+	45%{ transform: rotate(0deg);}
+	55%{ transform: rotate(7deg);}
+	65%{ transform: rotate(0deg);}
+	75%{ transform: rotate(7deg);}
+	85%{ transform: rotate(0deg);}
+	100%{ transform: rotate(0deg);}
+}
+			.event-con{ padding-top:123px; position:relative;}
+			.event-con .event-join{ width:410px; height:200px; display:block; border-radius:0 20px 20px 0;}
+			.event-con span{ padding:48px 0 0 34px; box-sizing:border-box; background:#de0b1c;}
+			.event-con span img:nth-child(2){ margin:0 20px;}
+			.event-con span img:nth-child(1){ position:relative; animation:event-join1 1.2s linear infinite normal;}
+			.event-con span img:nth-child(3){ position:relative; animation:event-join2 1.2s linear infinite normal;}
+@keyframes event-join1{
+	0%{ left:0px;}
+	25%{ left:6px;}
+	45%{ left:0px;}
+	65%{ left:9px;}
+	100%{ left:0px;}
+}
+@keyframes event-join2{
+	0%{ left:0px;}
+	25%{ left:-6px;}
+	45%{ left:0px;}
+	65%{ left:-9px;}
+	100%{ left:0px;}
+}
+			.event-con > img:nth-of-type(1){ display:block; margin:29px auto 0 auto; position:relative; z-index:5;}
+			.event-con > img:nth-of-type(2){ position:absolute; z-index:3; top:-36px;}
+			.event-con > a{ position:absolute; top:123px; z-index:4; text-indent:-9999px;}
+
+		</style>
+	</head>
+
+	<body>
+		<div class="event-wrap_sh">
+			<div class="event-tit clear">
+				<img src="20231013/event_tit1.png" width="1080" height="213" alt="최저가로" >
+				<img src="20231013/event_tit2.png" width="1140" height="176" alt="쏜다" data-aos="fade-left">
+			</div>
+			<div class="event-con">
+				<span class="event-join">
+					<img src="20231013/event_join1.png" width="39" height="105" alt="-">
+					<img src="20231013/event_join2.png" width="192" height="105" alt="신규회원바로가입">
+					<img src="20231013/event_join3.png" width="39" height="105"alt="-">
+				</span>
+				<img src="20231013/event_price.gif" width="900" height="480" alt="단문9원,장문28원,사진80원,팩스28원">
+				<img src="20231013/event_gun.png" width="1000" height="657" alt="-" data-aos="fade-up">
+				<a href="javascript:menu_link('join');" class="event-join">신규회원바로가입</a>
+			</div>
+		</div>
+
+		<script> 
+			AOS.init(); 
+		</script>
+	</body>
+</html> 
